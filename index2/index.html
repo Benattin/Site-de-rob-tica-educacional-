@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robótica educacional</title>
+    <link rel="stylesheet" href="paginaprincipal2.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-text">Robótica Educacional</span>
+                <span class="logo-badge">fundamental II</span>
+            </div>
+            <div class="nav-links">
+                <a href="#problema" class="nav-link">Problema</a>
+                <a href="#impacto" class="nav-link">Impacto</a>
+                <a href="#solucao" class="nav-link">Solução</a>
+                <a href="#contato" class="nav-link">Contato</a> 
+            </div>
+            <button class="menu-mobile">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title animate-title">
+                    <span class="title-line">Tecnologia que</span>
+                    <span class="title-line gradient-text">transforma realidades</span>
+                </h1>
+                <p class="hero-subtitle">Ana, 16 anos, periferia de São Paulo. Hoje programa robôs. Há um ano, achava que "matemática não era pra ela".</p>
+                <div class="hero-stats">    
+                <button class="btn-primary" onclick="document.querySelector('#problema').scrollIntoView({behavior: 'smooth'})">
+                    Explorar <i class="fas fa-arrow-down"></i>
+                </button>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-robot">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="circuit-lines"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SEÇÃO PROBLEMA -->
+    <section id="problema" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">O abismo educacional</h2>
+            <div class="cards-grid">
+                <div class="card card-problema reveal">
+                    <div class="card-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Ensino teórico</h3>
+                    <p>83% das aulas ainda são apenas quadro e livro. Zero experimentação.</p>
+                    <div class="card-meter">
+                        <div class="meter-bar">
+                            <div class="meter-fill" style="width: 83%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-problema reveal">
+                    <div class="card-icon">
+                        <i class="fas fa-wifi-slash"></i>
+                    </div>
+                    <h3>Sem infraestrutura</h3>
+                    <p>Apenas 12% têm laboratórios de ciências funcionando.</p>
+                    <div class="card-meter">
+                        <div class="meter-bar">
+                            <div class="meter-fill" style="width: 12%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card card-problema reveal">
+                    <div class="card-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Bloqueio em exatas</h3>
+                    <p>67% dos alunos acreditam que "não nasceram para matemática".</p>
+                    <div class="card-meter">
+                        <div class="meter-bar">
+                            <div class="meter-fill" style="width: 67%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GRÁFICO INTERATIVO 3D -->
+            <div class="chart-3d-container reveal">
+                <h3 class="chart-title">Acesso à tecnologia por região</h3>
+                <div class="bars-3d">
+                    <div class="bar-3d" style="height: 180px">
+                        <div class="bar-front">78%</div>
+                        <div class="bar-top"></div>
+                        <div class="bar-side"></div>
+                    </div>
+                    <div class="bar-3d" style="height: 80px">
+                        <div class="bar-front">34%</div>
+                        <div class="bar-top"></div>
+                        <div class="bar-side"></div>
+                    </div>
+                    <div class="bar-3d" style="height: 30px">
+                        <div class="bar-front">12%</div>
+                        <div class="bar-top"></div>
+                        <div class="bar-side"></div>
+                    </div>
+                </div>
+                <div class="bar-labels">
+                    <span>Privadas</span>
+                    <span>Públicas (centro)</span>
+                    <span>Públicas (periferia)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO IMPACTO -->
+    <section id="impacto" class="section bg-dark">
+        <div class="container">
+            <h2 class="section-title light reveal">Se nada mudar</h2>
+            
+            <div class="timeline reveal">
+                <div class="timeline-item">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-content">
+                        <h4>Evasão escolar</h4>
+                        <p>+40% de abandono no 9º ano em áreas vulneráveis</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2026</div>
+                    <div class="timeline-content">
+                        <h4>Desigualdade técnica</h4>
+                        <p>1 em cada 100 jovens da periferia buscam a area de tech</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2030</div>
+                    <div class="timeline-content">
+                        <h4>Perda econômica</h4>
+                        <p>R$ 2,3 bi em potencial de inovação perdido</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NÚMEROS QUE GIram -->
+            <div class="counter-grid reveal">
+                <div class="counter-item">
+                    <div class="counter-circle" data-value="72">
+                        <span>0%</span>
+                    </div>
+                    <p>maior permanência com robótica</p>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-circle" data-value="45">
+                        <span>0%</span>
+                    </div>
+                    <p>permanência sem programa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO SOLUÇÃO -->
+    <section id="solucao" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">A revolução começa aqui</h2>
+            
+            <div class="solution-showcase">
+                <div class="solution-card reveal">
+                    <div class="solution-3d">
+                        <i class="fas fa-microchip"></i>
+                        <div class="orbit">
+                            <div class="electron"></div>
+                            <div class="electron"></div>
+                            <div class="electron"></div>
+                        </div>
+                    </div>
+                    <h3>Kits de baixo custo</h3>
+                    <p>R$ 250/aluno/ano - mais barato do mercado</p>
+                    <div class="price-tag">
+                        <span class="old-price">R$ 350</span>
+                        <span class="new-price">R$ 250</span>
+                    </div>
+                </div>
+
+                <div class="solution-card reveal">
+                    <div class="solution-3d">
+                        <i class="fas fa-laptop-code"></i>
+                        <div class="pulse-ring"></div>
+                    </div>
+                    <h3>Plataforma gamificada</h3>
+                    <p>+200 desafios · 15h de conteúdo · modo offline</p>
+                    <div class="badge-tech">
+                        <span>blockly</span>
+                        <span>python</span>
+                    </div>
+                </div>
+
+                <div class="solution-card reveal">
+                    <div class="solution-3d">
+                        <i class="fas fa-chalkboard"></i>
+                        <div class="floating-icons">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                    </div>
+                    <h3>Formação de professores</h3>
+                    <p>+5000 docentes capacitados em 2024</p>
+                    <div class="progress-ring">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="45" fill="none" stroke="#e2e8f0" stroke-width="8"/>
+                            <circle cx="50" cy="50" r="45" fill="none" stroke="#0a7c7c" stroke-width="8" 
+                                    stroke-dasharray="283" stroke-dashoffset="85" stroke-linecap="round"/>
+                        </svg>
+                        <span>70%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODELO DE NEGÓCIO INTERATIVO -->
+            <div class="business-model reveal">
+                <h3>Como funciona</h3>
+                <div class="model-steps">
+                    <div class="step" data-step="1">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Assinatura escolar</h4>
+                            <p>R$ 1.200/mês por turma · inclui kits + plataforma</p>
+                        </div>
+                    </div>
+                    <div class="step" data-step="2">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Parcerias públicas</h4>
+                            <p>Editais de inovação · BNDES · Secretarias de Educação</p>
+                        </div>
+                    </div>
+                    <div class="step" data-step="3">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Impacto social</h4>
+                            <p>4 turmas atendidas com um mesmo kit (reutilização)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS COM AVATARES ANIMADOS -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title reveal">Quem já está transformando</h2>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-avatar">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%230a7c7c'/%3E%3Ctext x='50' y='70' font-size='50' text-anchor='middle' fill='white' font-family='Arial'%3E👩%3C/text%3E%3C/svg%3E" alt="avatar">
+                    </div>
+                    <p class="testimonial-text">"Meus alunos construíram um robô que irriga a horta da escola. Eles aprenderam mais em um mês do que em todo o ano passado."</p>
+                    <h4>Ana Paula</h4>
+                    <span>Professora, CEU Heliópolis</span>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-avatar">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%230a7c7c'/%3E%3Ctext x='50' y='70' font-size='50' text-anchor='middle' fill='white' font-family='Arial'%3E👨%3C/text%3E%3C/svg%3E" alt="avatar">
+                    </div>
+                    <p class="testimonial-text">"Nunca imaginei que poderia programar. Hoje quero ser engenheiro da NASA."</p>
+                    <h4>João Miguel</h4>
+                    <span>Aluno, 14 anos · Recife</span>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA INTERATIVO -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content reveal">
+                <h2>Quer levar robótica para sua escola?</h2>
+                <p>Atendemos redes públicas, secretarias e escolas individuais.</p>
+                <form class="cta-form" id="contato">
+                    <input type="email" placeholder="Seu e-mail" required>
+                    <button type="submit" class="btn-cta">
+                        Quero saber mais <i class="fas fa-rocket"></i>
+                    </button>
+                </form>
+                <div class="social-proof">
+                    <span>+200 escolas</span>
+                    <span>+50k alunos</span>
+                    <span>+5 estados</span>
+                </div>
+            </div>
+        </div>
+        <div class="particles-bottom"></div>
+    </section>
+
+    <!-- FOOTER COMPLETO -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <h3>Robótica educacional</h3>
+                    <p>Tecnologia que transforma realidades desde 2026</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Sobre</h4>
+                        <ul>
+                            <li><a href="#">Como funciona</a></li>
+                            <li><a href="#">Impacto</a></li>
+                            <li><a href="#">Transparência</a></li>
+                            <li><a href="#">Carreiras</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Para escolas</h4>
+                        <ul>
+                            <li><a href="#">Planos</a></li>
+                            <li><a href="#">Formação</a></li>
+                            <li><a href="#">Kits</a></li>
+                            <li><a href="#">Plataforma</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Recursos</h4>
+                        <ul>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Casos de sucesso</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Suporte</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Robótica educacional. Todos os direitos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Política de privacidade</a>
+                    <a href="#">Termos de uso</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- SCROLL TO TOP -->
+        <button class="scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
